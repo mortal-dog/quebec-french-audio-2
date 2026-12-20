@@ -6,11 +6,8 @@
 # needs; GitHub release assets send neither.
 name: Deploy site
 
-# No paths filter: `pnpm git:squash` force-pushes an orphan commit, and a filter has no
-# commit range to match against, so it would silently skip the deploy.
+# Owner 2026-12-20: deploy only on manual dispatch.
 on:
-  push:
-    branches: [main]
   workflow_dispatch:
 
 permissions:
